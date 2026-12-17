@@ -1,43 +1,43 @@
 {
-  "version": "0.2.6",
-  "notes": "Linux builds (AppImage and .deb) and steadier download links.",
-  "pub_date": "2026-10-14T21:28:24Z",
+  "version": "0.2.7",
+  "notes": "Amelia now keeps your conversations in its own private folder and brings over everything from the earlier version automatically, without changing the earlier version's files. Updating no longer interrupts a conversation that is still running.",
+  "pub_date": "2026-12-17T17:34:02Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObGVGMk1YVW14ME9qNUozY00xWGtOSDREdG9CZEE5a2VsWDFxcjFGano1TlM0cDZ5MVhxdE9WN1FhZVN3L1FBUWtWV0VSU3EzcjNWSXd3TnZ5MGp3dGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMDEyOTUwCWZpbGU6QW1lbGlhJ3MgQWdlbnQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi42CkY1aFRXTzB4aWJGSTNMNHI0bjlTN1U4S1BlMStRempHM3B2eHVLVEV1ZFdpUFkrc3crTnNDaHdIc0lvdWM0aTkrVFhnVlhOckFmTnBVMVJpKzhIUEFnPT0K",
-      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.6/Amelia.s.Agent_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObFRZM1VEZ2hFWDVjdnFxaTgrSUg2NkVjMGRYUW5pZDV1c0NiOUtCRXlvQUhYbkxMUEJCb2xFTDFuNE1SazBjemNqdWZEb3kyQWpacmdKaEJUVU1hZXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg2NjgxCWZpbGU6QW1lbGlhJ3MgQWdlbnQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi43ClJyL3NVQmVwOEh2N3ZrT1hKMGl1TVkzeUw3U3REWXNzVEMvSzluTitSNndLcVFTTDFhVzA2YktIcUs3NGZKVDl5UXlwcnZDalQ0MmZ4dHVMZFpvb0NBPT0K",
+      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.7/Amelia.s.Agent_universal.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObGVGMk1YVW14ME9qNUozY00xWGtOSDREdG9CZEE5a2VsWDFxcjFGano1TlM0cDZ5MVhxdE9WN1FhZVN3L1FBUWtWV0VSU3EzcjNWSXd3TnZ5MGp3dGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMDEyOTUwCWZpbGU6QW1lbGlhJ3MgQWdlbnQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi42CkY1aFRXTzB4aWJGSTNMNHI0bjlTN1U4S1BlMStRempHM3B2eHVLVEV1ZFdpUFkrc3crTnNDaHdIc0lvdWM0aTkrVFhnVlhOckFmTnBVMVJpKzhIUEFnPT0K",
-      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.6/Amelia.s.Agent_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObFRZM1VEZ2hFWDVjdnFxaTgrSUg2NkVjMGRYUW5pZDV1c0NiOUtCRXlvQUhYbkxMUEJCb2xFTDFuNE1SazBjemNqdWZEb3kyQWpacmdKaEJUVU1hZXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg2NjgxCWZpbGU6QW1lbGlhJ3MgQWdlbnQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi43ClJyL3NVQmVwOEh2N3ZrT1hKMGl1TVkzeUw3U3REWXNzVEMvSzluTitSNndLcVFTTDFhVzA2YktIcUs3NGZKVDl5UXlwcnZDalQ0MmZ4dHVMZFpvb0NBPT0K",
+      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.7/Amelia.s.Agent_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObGVGMk1YVW14ME9qNUozY00xWGtOSDREdG9CZEE5a2VsWDFxcjFGano1TlM0cDZ5MVhxdE9WN1FhZVN3L1FBUWtWV0VSU3EzcjNWSXd3TnZ5MGp3dGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMDEyOTUwCWZpbGU6QW1lbGlhJ3MgQWdlbnQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi42CkY1aFRXTzB4aWJGSTNMNHI0bjlTN1U4S1BlMStRempHM3B2eHVLVEV1ZFdpUFkrc3crTnNDaHdIc0lvdWM0aTkrVFhnVlhOckFmTnBVMVJpKzhIUEFnPT0K",
-      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.6/Amelia.s.Agent_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObFRZM1VEZ2hFWDVjdnFxaTgrSUg2NkVjMGRYUW5pZDV1c0NiOUtCRXlvQUhYbkxMUEJCb2xFTDFuNE1SazBjemNqdWZEb3kyQWpacmdKaEJUVU1hZXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg2NjgxCWZpbGU6QW1lbGlhJ3MgQWdlbnQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi43ClJyL3NVQmVwOEh2N3ZrT1hKMGl1TVkzeUw3U3REWXNzVEMvSzluTitSNndLcVFTTDFhVzA2YktIcUs3NGZKVDl5UXlwcnZDalQ0MmZ4dHVMZFpvb0NBPT0K",
+      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.7/Amelia.s.Agent_universal.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObGVGMk1YVW14ME9qNUozY00xWGtOSDREdG9CZEE5a2VsWDFxcjFGano1TlM0cDZ5MVhxdE9WN1FhZVN3L1FBUWtWV0VSU3EzcjNWSXd3TnZ5MGp3dGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMDEyOTUwCWZpbGU6QW1lbGlhJ3MgQWdlbnQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi42CkY1aFRXTzB4aWJGSTNMNHI0bjlTN1U4S1BlMStRempHM3B2eHVLVEV1ZFdpUFkrc3crTnNDaHdIc0lvdWM0aTkrVFhnVlhOckFmTnBVMVJpKzhIUEFnPT0K",
-      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.6/Amelia.s.Agent_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObFRZM1VEZ2hFWDVjdnFxaTgrSUg2NkVjMGRYUW5pZDV1c0NiOUtCRXlvQUhYbkxMUEJCb2xFTDFuNE1SazBjemNqdWZEb3kyQWpacmdKaEJUVU1hZXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg2NjgxCWZpbGU6QW1lbGlhJ3MgQWdlbnQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi43ClJyL3NVQmVwOEh2N3ZrT1hKMGl1TVkzeUw3U3REWXNzVEMvSzluTitSNndLcVFTTDFhVzA2YktIcUs3NGZKVDl5UXlwcnZDalQ0MmZ4dHVMZFpvb0NBPT0K",
+      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.7/Amelia.s.Agent_universal.app.tar.gz"
     },
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObGVGMk1YVW14ME9qNUozY00xWGtOSDREdG9CZEE5a2VsWDFxcjFGano1TlM0cDZ5MVhxdE9WN1FhZVN3L1FBUWtWV0VSU3EzcjNWSXd3TnZ5MGp3dGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMDEyOTUwCWZpbGU6QW1lbGlhJ3MgQWdlbnQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi42CkY1aFRXTzB4aWJGSTNMNHI0bjlTN1U4S1BlMStRempHM3B2eHVLVEV1ZFdpUFkrc3crTnNDaHdIc0lvdWM0aTkrVFhnVlhOckFmTnBVMVJpKzhIUEFnPT0K",
-      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.6/Amelia.s.Agent_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObFRZM1VEZ2hFWDVjdnFxaTgrSUg2NkVjMGRYUW5pZDV1c0NiOUtCRXlvQUhYbkxMUEJCb2xFTDFuNE1SazBjemNqdWZEb3kyQWpacmdKaEJUVU1hZXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg2NjgxCWZpbGU6QW1lbGlhJ3MgQWdlbnQuYXBwLnRhci5negl2ZXJzaW9uOjAuMi43ClJyL3NVQmVwOEh2N3ZrT1hKMGl1TVkzeUw3U3REWXNzVEMvSzluTitSNndLcVFTTDFhVzA2YktIcUs3NGZKVDl5UXlwcnZDalQ0MmZ4dHVMZFpvb0NBPT0K",
+      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.7/Amelia.s.Agent_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObGFQU2JNdFFOZjBlVUpadFc0d0pFRFpmZkJoOCt4SGdvbEZSUkZzRDA4WHZ1QW5HQVRvN0U1d0xFOUd5b2tEazNESFFTWUFNM005WDFaWFFkZlp1Mnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMDEzMjIwCWZpbGU6QW1lbGlhJ3MgQWdlbnRfMC4yLjZfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMi42CjRLSGlPVUVYUnlKK3FGckQ2b2ZZU0k3bmNibFUzUWw2MG96ZlRBMHpSREdPMVZwcEllalJQYU10djhYUzlOSUZwc2NONy9jd2YvMFJXTkE4YytMckJBPT0K",
-      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.6/Amelia.s.Agent_0.2.6_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObFRCRnQxVmJmKzNFTTBnbWtLb1RxemN6RWp4UzY2bjlUUThIZzdIQUV2VFZTTkdrNTVyWStFVnpVWURFNm9ZSW13Y2xGcHRsV2R2ZXVhMVB0Nmd4emdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg3NTA3CWZpbGU6QW1lbGlhJ3MgQWdlbnRfMC4yLjdfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMi43Cm5OdkFYNWRnZzhvU2loZ1B1c0JrUVVuRjRGdUtYa1VkbVdYZnlYSDRaMDBZSkN0WVlwQU1ya1MzaDVEN3Fmd0I0RzUzM1h4TW5KblU0dWhmUGJOQ0FRPT0K",
+      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.7/Amelia.s.Agent_0.2.7_x64_en-US.msi"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObGFQU2JNdFFOZjBlVUpadFc0d0pFRFpmZkJoOCt4SGdvbEZSUkZzRDA4WHZ1QW5HQVRvN0U1d0xFOUd5b2tEazNESFFTWUFNM005WDFaWFFkZlp1Mnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMDEzMjIwCWZpbGU6QW1lbGlhJ3MgQWdlbnRfMC4yLjZfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMi42CjRLSGlPVUVYUnlKK3FGckQ2b2ZZU0k3bmNibFUzUWw2MG96ZlRBMHpSREdPMVZwcEllalJQYU10djhYUzlOSUZwc2NONy9jd2YvMFJXTkE4YytMckJBPT0K",
-      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.6/Amelia.s.Agent_0.2.6_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObFRCRnQxVmJmKzNFTTBnbWtLb1RxemN6RWp4UzY2bjlUUThIZzdIQUV2VFZTTkdrNTVyWStFVnpVWURFNm9ZSW13Y2xGcHRsV2R2ZXVhMVB0Nmd4emdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg3NTA3CWZpbGU6QW1lbGlhJ3MgQWdlbnRfMC4yLjdfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMi43Cm5OdkFYNWRnZzhvU2loZ1B1c0JrUVVuRjRGdUtYa1VkbVdYZnlYSDRaMDBZSkN0WVlwQU1ya1MzaDVEN3Fmd0I0RzUzM1h4TW5KblU0dWhmUGJOQ0FRPT0K",
+      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.7/Amelia.s.Agent_0.2.7_x64_en-US.msi"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObGVNSHU1aTI3WDkySHVuVHFQQWVLcjA1S29sYWVvNWh4TXdCLzI2QUdTMWUzempERnhrS3AxWkp6em91L05zU3JFd3VHSjJTY1ErSC8rNkJsQzZPQXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMDEzMDU0CWZpbGU6QW1lbGlhJ3MgQWdlbnRfMC4yLjZfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjIuNgpTcmlUbm5zQm5oMmlyb0NOd0phTGR2OEFIUWk5dTBBYkxlZGNzT21HbmMrSEpOQ1NXemFQbktsNHozbjR5VVBHNTY5ZUNCZHQ1VWpyRDZnT2dUbGxBZz09Cg==",
-      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.6/Amelia.s.Agent_0.2.6_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObFdNL2IvS3FoYWZYVzNxTW0ycEpHRG45amdDbVNjQ3dDZnBjWDJrbUxjMTFNMUd2Ulg2V3B0MW1CNllHK095VmxRMTJxLzIyTFV0UmdXUkdsR05XblFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg3MDY5CWZpbGU6QW1lbGlhJ3MgQWdlbnRfMC4yLjdfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjIuNwplRkcyUUVzNlNKbkRENGhGd0VlMUVDUElyVDQ2NHdqWWxzQ3lRbGEzN3grb1k2TVVSYVZFNVZ0WEpJeUFCZ2p5b3ljVGZreGVrRnFnRDh0Zi9JUjZCdz09Cg==",
+      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.7/Amelia.s.Agent_0.2.7_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObGVNSHU1aTI3WDkySHVuVHFQQWVLcjA1S29sYWVvNWh4TXdCLzI2QUdTMWUzempERnhrS3AxWkp6em91L05zU3JFd3VHSjJTY1ErSC8rNkJsQzZPQXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMDEzMDU0CWZpbGU6QW1lbGlhJ3MgQWdlbnRfMC4yLjZfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjIuNgpTcmlUbm5zQm5oMmlyb0NOd0phTGR2OEFIUWk5dTBBYkxlZGNzT21HbmMrSEpOQ1NXemFQbktsNHozbjR5VVBHNTY5ZUNCZHQ1VWpyRDZnT2dUbGxBZz09Cg==",
-      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.6/Amelia.s.Agent_0.2.6_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSZzYwNmZZZ0lObFdNL2IvS3FoYWZYVzNxTW0ycEpHRG45amdDbVNjQ3dDZnBjWDJrbUxjMTFNMUd2Ulg2V3B0MW1CNllHK095VmxRMTJxLzIyTFV0UmdXUkdsR05XblFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDg3MDY5CWZpbGU6QW1lbGlhJ3MgQWdlbnRfMC4yLjdfYW1kNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjIuNwplRkcyUUVzNlNKbkRENGhGd0VlMUVDUElyVDQ2NHdqWWxzQ3lRbGEzN3grb1k2TVVSYVZFNVZ0WEpJeUFCZ2p5b3ljVGZreGVrRnFnRDh0Zi9JUjZCdz09Cg==",
+      "url": "https://github.com/RORHITD/amelia-desktop-releases/releases/download/desktop-v0.2.7/Amelia.s.Agent_0.2.7_amd64.AppImage"
     }
   }
 }
